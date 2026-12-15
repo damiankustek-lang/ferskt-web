@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="is" class="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferskt hreinsun</title>
+<meta name="claude:search" content="Draft luxury company website for a carpet, upholstery and mattress cleaning service with ozone odour treatment, in Icelandic, English, Slovak and Polish. Visitors scroll an editorial, hotel-like page with full-screen interior photos, read about services, learn what ozone treatment does, estimate a price and send a quote request. Ivory, espresso and champagne palette with elegant serif headings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f3ec,#14110e);--ink:light-dark(#1d1915,#f1ebe1);--mute:light-dark(#6f665c,#b9ae9f);--esp:#1a1511;--ivory:#f7f3ec;--gold:#b8955a;--line:light-dark(#1d191522,#f1ebe122);--panel:light-dark(#efe8dc,#1d1813)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.7 Jost,system-ui,sans-serif;overflow-x:clip;letter-spacing:.01em}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(44px,7vw,96px)}h2{font-size:clamp(36px,4.6vw,64px)}h3{font-size:clamp(26px,2.4vw,34px);font-weight:500}
+em{font-style:italic;color:var(--gold)}
+a{color:inherit}
+html:not(.is) .is,html:not(.en) .en,html:not(.sk) .sk,html:not(.pl) .pl{display:none}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,20px)}
+.sec{padding-block:clamp(70px,10vw,150px)}
+.kick{font:400 14px Jost,sans-serif;color:var(--gold);display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.kick::before{content:"";width:48px;height:1px;background:var(--gold)}
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:30px;padding:22px max(5vw,20px);color:#fff;transition:background .4s,padding .4s}
+nav.solid{background:#1a1511f2;padding-block:14px}
+.logo{font:500 30px "Cormorant Garamond",serif;letter-spacing:.06em;text-decoration:none;margin-right:auto}
+.logo small{display:block;font:400 11px Jost,sans-serif;letter-spacing:.3em;color:var(--gold);margin-top:-4px}
+nav a.l{text-decoration:none;font-size:15px;opacity:.85;position:relative}
+nav a.l::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:1px;background:var(--gold);transition:width .3s}
+nav a.l:hover::after{width:100%}
+.lang{background:#1a151166;color:#fff;border:1px solid #ffffff55;min-height:44px;min-width:64px;padding:0 10px;font:400 15px Jost,sans-serif;cursor:pointer}.lang option{color:#1a1511}
+.cta{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 30px;border:1px solid var(--gold);color:inherit;text-decoration:none;font:400 15px Jost,sans-serif;letter-spacing:.06em;background:none;cursor:pointer;position:relative;overflow:hidden;transition:color .4s}
+.cta::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateX(-101%);transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1}
+.cta:hover{color:#1a1511}.cta:hover::before{transform:none}
+.cta.f{background:var(--gold);color:#1a1511}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#1a1511}
+.hero .ph{position:absolute;inset:0;background:radial-gradient(80% 60% at 70% 30%,#5a4632,#1a1511) center/cover;animation:kb 24s ease-in-out infinite alternate}
+.hero .ph{background-image:linear-gradient(180deg,#0000 30%,#0000),url(hero.jpg)}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-1%,-1%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1a1511cc 0%,#1a151155 55%,#1a151111 100%),linear-gradient(180deg,#1a151188 0%,#1a151100 35%,#1a1511cc 100%)}
+.hero .kick{color:#e8d3a8}.hero .kick::before{background:#e8d3a8}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(60px,9vw,120px)}
+.hero p{font-size:clamp(17px,1.5vw,20px);max-width:34em;color:#efe6d8;margin:0 0 36px}
+.hero h1{max-width:12em}
+.reveal{opacity:0;transform:translateY(24px);animation:up 1.2s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.2s}.d2{animation-delay:.45s}.d3{animation-delay:.7s}
+@keyframes up{to{opacity:1;transform:none}}
+.scroll{position:absolute;right:max(5vw,20px);bottom:40px;z-index:2;font-size:12px;letter-spacing:.3em;writing-mode:vertical-rl;color:#efe6d8;display:flex;align-items:center;gap:14px}
+.scroll::after{content:"";width:1px;height:70px;background:linear-gradient(#b8955a,#0000);animation:dr 2.2s infinite}
+@keyframes dr{from{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}to{transform:scaleY(0);transform-origin:bottom}}
+/* intro */
+.intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:end}
+.intro h2{font-size:clamp(34px,4vw,56px)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:60px}
+.stats div{padding:28px 20px 0 0}
+.stats b{display:block;font:300 clamp(40px,5vw,64px)/1 "Cormorant Garamond",serif;color:var(--gold)}
+.stats span{color:var(--mute);font-size:15px}
+/* services editorial */
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:center;margin-top:clamp(60px,8vw,120px)}
+.svc:nth-child(even) .img{order:2}
+.img{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--panel)}
+.img i{position:absolute;inset:0;background:center/cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.img:hover i{transform:scale(1.06)}
+.img::after{content:"";position:absolute;inset:18px;border:1px solid #ffffff55;pointer-events:none}
+.svc .n{font:italic 300 22px "Cormorant Garamond",serif;color:var(--gold)}
+.svc p{color:var(--mute);max-width:30em}
+.svc ul{list-style:none;padding:0;margin:24px 0 0;border-top:1px solid var(--line)}
+.svc li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.svc li span:last-child{color:var(--gold);white-space:nowrap}
+/* ozone */
+.oz{background:var(--esp);color:#efe6d8;position:relative;overflow:hidden}
+.oz .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);position:relative;z-index:1}
+.oz p{color:#cfc3b2}
+.oz .note{border-left:1px solid var(--gold);padding-left:22px;margin-top:30px;font-style:italic;font-family:"Cormorant Garamond",serif;font-size:22px;line-height:1.4;color:#efe6d8}
+.oz ol{list-style:none;padding:0;margin:0;counter-reset:o}
+.oz li{border-top:1px solid #ffffff1f;padding:20px 0;display:grid;grid-template-columns:60px minmax(0,1fr);gap:10px}
+.oz li::before{counter-increment:o;content:counter(o,upper-roman);font:italic 300 26px "Cormorant Garamond",serif;color:var(--gold)}
+.mist{position:absolute;border-radius:50%;filter:blur(60px);opacity:.35;background:#b8955a;width:420px;height:420px;right:-120px;top:-120px}
+.ozx{background:var(--panel)}
+.eff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:34px;margin:40px 0 70px}
+.eff div{border-top:1px solid var(--gold);padding-top:18px}
+.eff b{display:block;font:500 26px/1.2 "Cormorant Garamond",serif;margin-bottom:8px}
+.eff p{margin:0;color:var(--mute)}
+.ozg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,6vw,90px)}
+.chips{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{border:1px solid var(--line);padding:9px 16px;font-size:15px;background:var(--bg);transition:border-color .3s,color .3s}
+.chips li:hover{border-color:var(--gold);color:var(--gold)}
+.lim{list-style:none;padding:0;margin:16px 0 20px}
+.lim li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative;color:var(--mute)}
+.lim li::before{content:"×";position:absolute;left:0;top:9px;color:var(--gold);font:400 22px "Cormorant Garamond",serif}
+@media(max-width:860px){.ozg{grid-template-columns:1fr}}
+.mbook{display:none}
+@media(max-width:860px){.mbook{display:flex;justify-content:center;position:fixed;left:16px;right:16px;bottom:max(14px,env(safe-area-inset-bottom));z-index:15;box-shadow:0 10px 30px #0006}footer{padding-bottom:110px}}
+/* calc */
+.calc{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:clamp(24px,5vw,70px);margin-top:50px;align-items:start}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.row b{font:500 24px "Cormorant Garamond",serif;display:block}
+.row small{color:var(--mute);font-size:14px}
+.stp{display:flex;align-items:center;gap:4px}
+.stp button{width:44px;height:44px;border:1px solid var(--line);background:none;color:inherit;font-size:20px;cursor:pointer;transition:background .3s,color .3s}
+.stp button:hover{background:var(--gold);color:#1a1511;border-color:var(--gold)}
+.stp output{width:48px;text-align:center;font:300 26px "Cormorant Garamond",serif}
+.tot{background:var(--esp);color:#efe6d8;padding:40px 34px;position:sticky;top:100px}
+.tot .num{font:300 clamp(44px,5vw,64px)/1 "Cormorant Garamond",serif;color:var(--gold);margin:14px 0 10px}
+.small{font-size:13px;opacity:.75}
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,100px)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:24px 0;display:flex;justify-content:space-between;gap:20px;font:400 24px/1.3 "Cormorant Garamond",serif;min-height:44px}
+summary::after{content:"+";color:var(--gold);font-size:30px;line-height:.8;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 24px;color:var(--mute)}
+/* contact */
+.contact{position:relative;color:#fff;background:#1a1511;overflow:hidden}
+.contact .ph{position:absolute;inset:0;background:radial-gradient(70% 70% at 30% 40%,#4a3a2a,#1a1511) center/cover;opacity:.45}
+.contact .ph{background-image:url(contact.jpg)}
+.contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,100px)}
+.contact p{color:#e3d8c7}
+.info{margin-top:36px;display:grid;gap:18px}
+.info div{border-top:1px solid #ffffff2a;padding-top:14px}
+.info span{display:block;font-size:13px;color:var(--gold)}
+form{background:#f7f3ecf5;color:#1d1915;padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+label{display:grid;gap:6px;font-size:13px;color:#6f665c}
+input,select,textarea{font:300 17px Jost,sans-serif;border:0;border-bottom:1px solid #1d191544;background:none;padding:10px 0;color:#1d1915;min-height:46px;border-radius:0}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--gold)}
+.full{grid-column:1/-1}
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:14px}
+.chk input{width:20px;height:20px;min-height:auto;flex:none;accent-color:#b8955a;margin-top:3px}
+#ok{display:none;border-left:2px solid var(--gold);padding:10px 16px;font-size:15px}
+footer{background:#120e0b;color:#b9ae9f;padding-block:60px 40px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:30px}
+footer b{display:block;color:#efe6d8;font-weight:400;margin-bottom:8px}
+.credit{grid-column:1/-1;border-top:1px solid #ffffff1a;padding-top:22px;font-size:13px}
+/* scroll reveal */
+.rv{opacity:1}
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.js .rv.on{opacity:1;transform:none}
+@media(max-width:860px){nav a.l{display:none}.intro,.svc,.oz .wrap,.calc,.faq,.contact .wrap{grid-template-columns:1fr}.svc:nth-child(even) .img{order:0}.img{aspect-ratio:4/3}.tot{position:static}form{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.scroll{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav id="nav">
+  <a class="logo" href="#top">Ferskt<small>AKUREYRI</small></a>
+  <a class="l" href="#thjonusta"><span class="is">Þjónusta</span><span class="en">Services</span><span class="sk">Služby</span><span class="pl">Usługi</span></a>
+  <a class="l" href="#oson"><span class="is">Óson</span><span class="en">Ozone</span><span class="sk">Ozón</span><span class="pl">Ozon</span></a>
+  <a class="l" href="#verd"><span class="is">Verð</span><span class="en">Prices</span><span class="sk">Ceny</span><span class="pl">Ceny</span></a>
+  <a class="l" href="#tilbod"><span class="is">Hafa samband</span><span class="en">Contact</span><span class="sk">Kontakt</span><span class="pl">Kontakt</span></a>
+  <select class="lang" id="lang" aria-label="Language"><option value="is">IS</option><option value="en">EN</option><option value="sk">SK</option><option value="pl">PL</option></select>
+</nav>
+
+<header class="hero" id="top">
+  <div class="ph" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="kick reveal"><span class="is">Teppa-, húsgagna- og ósonhreinsun</span><span class="en">Carpet, upholstery and ozone care</span><span class="sk">Tepovanie kobercov, čalúnenia a ozón</span><span class="pl">Pranie dywanów, tapicerki i ozonowanie</span></div>
+    <h1 class="reveal d1"><span class="is">Heimilið þitt, <em>endurnært</em></span><span class="en">Your home, <em>renewed</em></span><span class="sk">Váš domov, <em>ako nový</em></span><span class="pl">Twój dom, <em>odnowiony</em></span></h1>
+    <p class="reveal d2"><span class="is">Vönduð djúphreinsun á teppum, sófum og dýnum, og ósonmeðferð gegn lykt. Við komum til þín á Akureyri og um allt Norðurland.</span><span class="en">Refined deep cleaning of carpets, sofas and mattresses, and ozone treatment against odours. We come to you in Akureyri and across North Iceland.</span><span class="sk">Precízne hĺbkové tepovanie kobercov, sedačiek a matracov a ozónové ošetrenie proti zápachu. Prídeme k vám v Akureyri a na celom severe Islandu.</span><span class="pl">Staranne pranie dywanów, kanap i materaców oraz ozonowanie przeciw zapachom. Przyjeżdżamy do Ciebie w Akureyri i na całej północy Islandii.</span></p>
+    <div class="reveal d3"><a class="cta f" href="#tilbod"><span class="is">Bóka heimsókn</span><span class="en">Book a visit</span><span class="sk">Objednať návštevu</span><span class="pl">Umów wizytę</span> →</a></div>
+  </div>
+  <div class="scroll"><span class="is">SKRUNA</span><span class="en">SCROLL</span><span class="sk">POSUŇTE</span><span class="pl">PRZEWIŃ</span></div>
+</header>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="intro rv">
+      <div>
+        <div class="kick"><span class="is">Um okkur</span><span class="en">About us</span><span class="sk">O nás</span><span class="pl">O nas</span></div>
+        <h2><span class="is">Við hugsum um textílinn þinn eins og <em>okkar eigin</em></span><span class="en">We care for your textiles as if they were <em>our own</em></span><span class="sk">O vaše textílie sa staráme, akoby boli <em>naše vlastné</em></span><span class="pl">Dbamy o Twoje tkaniny, jakby były <em>nasze własne</em></span></h2>
+      </div>
+      <p style="color:var(--mute)"><span class="is">Fagleg tæki, vönduð efni og heiðarleg ráðgjöf. Við segjum þér alltaf fyrirfram hvað er hægt að ná og hvað það kostar, áður en við byrjum.</span><span class="en">Professional equipment, careful products and honest advice. We always tell you upfront what can be achieved and what it costs, before we begin.</span><span class="sk">Profesionálne stroje, šetrné prípravky a úprimné rady. Vždy vám vopred povieme, čo sa dá dosiahnuť a koľko to stojí.</span><span class="pl">Profesjonalny sprzęt, delikatne środki i uczciwe doradztwo. Zawsze z góry mówimy, co da się osiągnąć i ile to kosztuje.</span></p>
+    </div>
+    <div class="stats rv">
+      <div><b><span class="is">Fast</span><span class="en">Fixed</span><span class="sk">Pevná</span><span class="pl">Stała</span></b><span class="is">verð staðfest fyrirfram</span><span class="en">price confirmed upfront</span><span class="sk">cena potvrdená vopred</span><span class="pl">cena potwierdzona z góry</span></div>
+      <div><b><span class="is">Heim</span><span class="en">Home</span><span class="sk">U vás</span><span class="pl">U Ciebie</span></b><span class="is">við komum til þín</span><span class="en">we come to you</span><span class="sk">prídeme k vám</span><span class="pl">przyjeżdżamy do Ciebie</span></div>
+      <div><b>4</b><span class="is">vefur á fjórum tungumálum</span><span class="en">website in four languages</span><span class="sk">web v štyroch jazykoch</span><span class="pl">strona w czterech językach</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="thjonusta" style="padding-top:0">
+  <div class="wrap" id="svc"></div>
+</section>
+
+<section class="sec oz" id="oson">
+  <div class="mist" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="rv">
+      <div class="kick"><span class="is">Ósonmeðferð</span><span class="en">Ozone treatment</span><span class="sk">Ozónové ošetrenie</span><span class="pl">Ozonowanie</span></div>
+      <h2><span class="is">Ferskt loft, <em>án ilmefna</em></span><span class="en">Fresh air, <em>without fragrance</em></span><span class="sk">Čerstvý vzduch, <em>bez parfumov</em></span><span class="pl">Świeże powietrze, <em>bez zapachów</em></span></h2>
+      <p><span class="is">Óson (O₃) brýtur niður efnin sem valda lykt í stað þess að fela hana. Hentar fyrir reykingalykt, dýralykt, fúkkalykt eftir raka og leiguíbúðir á milli gesta.</span><span class="en">Ozone (O₃) breaks down the compounds that cause odours instead of masking them. Suited to smoke, pet smell, musty smell after damp, and rentals between guests.</span><span class="sk">Ozón (O₃) rozkladá látky, ktoré spôsobujú zápach, namiesto toho, aby ho len prekryl. Vhodný na cigaretový dym, zápach zvierat, zatuchnutý zápach po vlhkosti a prenajímané byty medzi hosťami.</span><span class="pl">Ozon (O₃) rozkłada związki powodujące zapach, zamiast go maskować. Sprawdza się przy dymie papierosowym, zapachu zwierząt, stęchliźnie po wilgoci i w mieszkaniach na wynajem między gośćmi.</span></p>
+      <p class="note"><span class="is">Óson fjarlægir lykt en kemur ekki í stað þrifa eða viðgerðar á myglu. Við segjum þér heiðarlega hvað virkar.</span><span class="en">Ozone removes odours but does not replace cleaning or mould repair. We tell you honestly what works.</span><span class="sk">Ozón odstraňuje zápach, ale nenahrádza upratovanie ani odstránenie plesne. Úprimne vám povieme, čo pomôže.</span><span class="pl">Ozon usuwa zapachy, ale nie zastępuje sprzątania ani usuwania pleśni. Szczerze powiemy, co zadziała.</span></p>
+    </div>
+    <ol class="rv">
+      <li><div><b><span class="is">Skoðun</span><span class="en">Assessment</span><span class="sk">Posúdenie</span><span class="pl">Ocena</span></b><br><span class="is">Við metum uppruna lyktarinnar og rýmið.</span><span class="en">We assess the source of the smell and the space.</span><span class="sk">Posúdime zdroj zápachu a priestor.</span><span class="pl">Oceniamy źródło zapachu i pomieszczenie.</span></div></li>
+      <li><div><b><span class="is">Rýmið tæmt</span><span class="en">Space cleared</span><span class="sk">Vyprázdnenie priestoru</span><span class="pl">Opróżnienie pomieszczenia</span></b><br><span class="is">Fólk, dýr og plöntur fara út. Óson er ekki öruggt að anda að sér.</span><span class="en">People, pets and plants leave. Ozone is not safe to breathe.</span><span class="sk">Ľudia, zvieratá a rastliny odídu. Vdychovanie ozónu nie je bezpečné.</span><span class="pl">Ludzie, zwierzęta i rośliny wychodzą. Ozonem nie wolno oddychać.</span></div></li>
+      <li><div><b><span class="is">Meðferð</span><span class="en">Treatment</span><span class="sk">Ošetrenie</span><span class="pl">Zabieg</span></b><br><span class="is">Ósonvélin vinnur í lokuðu rými í ákveðinn tíma.</span><span class="en">The ozone machine works in the closed space for a set time.</span><span class="sk">Ozónový prístroj pracuje v uzavretom priestore počas stanoveného času.</span><span class="pl">Ozonator pracuje w zamkniętym pomieszczeniu przez ustalony czas.</span></div></li>
+      <li><div><b><span class="is">Útloftun</span><span class="en">Ventilation</span><span class="sk">Vetranie</span><span class="pl">Wietrzenie</span></b><br><span class="is">Við loftum út og afhendum rýmið þegar það er öruggt.</span><span class="en">We ventilate and hand the space back once it is safe.</span><span class="sk">Vyvetráme a priestor odovzdáme, keď je bezpečný.</span><span class="pl">Wietrzymy i oddajemy pomieszczenie, gdy jest bezpieczne.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+
+<section class="sec ozx" id="oson-ahrif">
+  <div class="wrap">
+    <div class="kick rv"><span class="is">Virkni ósons</span><span class="en">How ozone works</span><span class="sk">Účinnosť ozónu</span><span class="pl">Skuteczność ozonu</span></div>
+    <h2 class="rv"><span class="is">Hvað óson <em>getur</em></span><span class="en">What ozone <em>can do</em></span><span class="sk">Čo ozón <em>dokáže</em></span><span class="pl">Co potrafi <em>ozon</em></span></h2>
+    <div class="eff rv"><div><b><span class="is">Eyðir lykt</span><span class="en">Neutralises odours</span><span class="sk">Neutralizuje zápach</span><span class="pl">Neutralizuje zapachy</span></b><p><span class="is">Óson brýtur niður sameindirnar sem valda lykt, svo lyktin hverfur í stað þess að vera hulin með ilmefnum.</span><span class="en">Ozone oxidises the molecules that cause smells, so the odour is gone rather than covered with fragrance.</span><span class="sk">Ozón oxiduje molekuly, ktoré spôsobujú zápach. Zápach tak zmizne, nie je len prekrytý vôňou.</span><span class="pl">Ozon utlenia cząsteczki powodujące zapach, więc zapach znika, a nie jest tylko przykryty.</span></p></div><div><b><span class="is">Fækkar örverum</span><span class="en">Reduces microbes</span><span class="sk">Znižuje množstvo mikróbov</span><span class="pl">Ogranicza drobnoustroje</span></b><p><span class="is">Í háum styrk í tómu rými fækkar óson bakteríum, veirum og myglugróum í lofti og á óvörðum flötum.</span><span class="en">At high concentration in an empty room, ozone reduces bacteria, viruses and mould spores in the air and on exposed surfaces.</span><span class="sk">Vo vysokej koncentrácii v prázdnej miestnosti znižuje množstvo baktérií, vírusov a plesňových spór vo vzduchu a na odkrytých povrchoch.</span><span class="pl">W wysokim stężeniu w pustym pomieszczeniu ogranicza liczbę bakterii, wirusów i zarodników pleśni w powietrzu i na odsłoniętych powierzchniach.</span></p></div><div><b><span class="is">Nær alls staðar</span><span class="en">Reaches everywhere</span><span class="sk">Dostane sa všade</span><span class="pl">Dociera wszędzie</span></b><p><span class="is">Sem gas kemst það inn í textíl, horn og loftrásir þar sem þrif ná ekki til.</span><span class="en">As a gas it gets into textiles, corners and air ducts that cleaning can't reach.</span><span class="sk">Ako plyn prenikne do textílií, kútov a vzduchotechniky, kam sa pri upratovaní nedostanete.</span><span class="pl">Jako gaz wnika w tkaniny, zakamarki i kanały wentylacyjne, do których nie da się dotrzeć przy sprzątaniu.</span></p></div><div><b><span class="is">Engin efni eftir</span><span class="en">Leaves no chemicals</span><span class="sk">Nezanecháva chémiu</span><span class="pl">Nie zostawia chemii</span></b><p><span class="is">Óson brotnar aftur niður í súrefni. Eftir útloftun verða engar leifar eða ilmefni eftir.</span><span class="en">Ozone breaks down back into oxygen. After ventilation, no residue or perfume is left behind.</span><span class="sk">Ozón sa rozpadá späť na kyslík. Po vyvetraní nezostanú žiadne zvyšky ani parfumy.</span><span class="pl">Ozon rozpada się z powrotem do tlenu. Po wywietrzeniu nie zostają żadne pozostałości ani perfumy.</span></p></div></div>
+    <div class="ozg">
+      <div class="rv">
+        <h3><span class="is">Hvar það er notað</span><span class="en">Where it is used</span><span class="sk">Kde sa používa</span><span class="pl">Gdzie się stosuje</span></h3>
+        <ul class="chips"><li><span class="is">Reykingalykt í íbúðum og bílum</span><span class="en">Cigarette smoke in flats and cars</span><span class="sk">Cigaretový dym v bytoch a autách</span><span class="pl">Dym papierosowy w mieszkaniach i autach</span></li><li><span class="is">Brunalykt eftir eld</span><span class="en">Smell after a fire</span><span class="sk">Zápach po požiari</span><span class="pl">Zapach po pożarze</span></li><li><span class="is">Dýra- og þvaglykt</span><span class="en">Pet and urine smell</span><span class="sk">Zápach zvierat a moču</span><span class="pl">Zapach zwierząt i moczu</span></li><li><span class="is">Fúkkalykt eftir raka eða vatnstjón</span><span class="en">Musty smell after damp or flooding</span><span class="sk">Zatuchnutý zápach po vlhkosti či zatopení</span><span class="pl">Stęchlizna po wilgoci lub zalaniu</span></li><li><span class="is">Matar- og fitulykt</span><span class="en">Cooking and grease smell</span><span class="sk">Zápach z varenia a mastnoty</span><span class="pl">Zapach gotowania i tłuszczu</span></li><li><span class="is">Leiguíbúðir, Airbnb og hótelherbergi</span><span class="en">Rentals, Airbnb and hotel rooms</span><span class="sk">Prenájmy, Airbnb a hotelové izby</span><span class="pl">Wynajem, Airbnb i pokoje hotelowe</span></li><li><span class="is">Bílar og bílaleigubílar</span><span class="en">Cars and rental cars</span><span class="sk">Autá a požičovne áut</span><span class="pl">Samochody i auta z wypożyczalni</span></li><li><span class="is">Líkamsrækt, búningsklefar og íþróttabúnaður</span><span class="en">Gyms, changing rooms and sports gear</span><span class="sk">Posilňovne, šatne a športová výstroj</span><span class="pl">Siłownie, szatnie i sprzęt sportowy</span></li><li><span class="is">Við flutninga inn eða út</span><span class="en">When moving in or out</span><span class="sk">Pri sťahovaní</span><span class="pl">Przy przeprowadzce</span></li><li><span class="is">Skrifstofur og biðstofur</span><span class="en">Offices and waiting rooms</span><span class="sk">Kancelárie a čakárne</span><span class="pl">Biura i poczekalnie</span></li></ul>
+      </div>
+      <div class="rv">
+        <h3><span class="is">Hvað óson getur ekki</span><span class="en">What ozone can't do</span><span class="sk">Čo ozón nedokáže</span><span class="pl">Czego ozon nie zrobi</span></h3>
+        <ul class="lim"><li><span class="is">Það fjarlægir ekki upptökin: óhreinindi, þvag eða myglu þarf fyrst að hreinsa.</span><span class="en">It does not remove the source: dirt, urine or mould must be cleaned first.</span><span class="sk">Neodstráni zdroj: špinu, moč či pleseň treba najprv vyčistiť.</span><span class="pl">Nie usuwa źródła: brud, mocz czy pleśń trzeba najpierw wyczyścić.</span></li><li><span class="is">Það lagar ekki myglu inni í veggjum eða raka í byggingu.</span><span class="en">It does not fix mould inside walls or damp in the building.</span><span class="sk">Nevyrieši pleseň v stenách ani vlhkosť v stavbe.</span><span class="pl">Nie usunie pleśni w ścianach ani wilgoci w budynku.</span></li><li><span class="is">Það er aldrei notað meðan einhver er inni. Löng meðferð getur skemmt gúmmí og sum plastefni, svo við skömmtum eftir rýminu.</span><span class="en">It is never used while anyone is inside. Long exposure can wear rubber and some plastics, so we dose it to the space.</span><span class="sk">Nikdy sa nepoužíva, keď je niekto vnútri. Dlhé pôsobenie môže poškodiť gumu a niektoré plasty, preto dávku prispôsobíme priestoru.</span><span class="pl">Nigdy nie stosuje się go, gdy ktoś jest w środku. Długie działanie może niszczyć gumę i niektóre tworzywa, dlatego dobieramy dawkę do pomieszczenia.</span></li></ul>
+        <p class="small"><span class="is">Meðferð tekur yfirleitt nokkrar klukkustundir með útloftun. Við segjum þér nákvæman tíma fyrirfram.</span><span class="en">A treatment usually takes a few hours including ventilation. We tell you the exact time beforehand.</span><span class="sk">Ošetrenie zvyčajne trvá niekoľko hodín aj s vetraním. Presný čas vám povieme vopred.</span><span class="pl">Zabieg zwykle trwa kilka godzin razem z wietrzeniem. Dokładny czas podamy wcześniej.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="verd">
+  <div class="wrap">
+    <div class="kick rv"><span class="is">Verð</span><span class="en">Prices</span><span class="sk">Ceny</span><span class="pl">Ceny</span></div>
+    <h2 class="rv"><span class="is">Reiknaðu <em>áætlað verð</em></span><span class="en">Estimate <em>your price</em></span><span class="sk">Vypočítajte si <em>orientačnú cenu</em></span><span class="pl">Oblicz <em>orientacyjną cenę</em></span></h2>
+    <p class="small"><span class="is">Sýnishornsverð í drögum.</span><span class="en">Sample prices in this draft.</span><span class="sk">Ukážkové ceny v návrhu.</span><span class="pl">Przykładowe ceny w wersji roboczej.</span></p>
+    <div class="calc">
+      <div id="rows"></div>
+      <div class="tot">
+        <span class="is">Áætlað verð með vsk.</span><span class="en">Estimate incl. VAT</span><span class="sk">Odhad vrátane DPH</span><span class="pl">Szacunkowa cena z VAT</span>
+        <div class="num" id="sum">0 kr.</div>
+        <p class="small"><span class="is">Fast verð staðfest áður en við byrjum.</span><span class="en">Fixed price confirmed before we begin.</span><span class="sk">Pevnú cenu potvrdíme pred začatím práce.</span><span class="pl">Stałą cenę potwierdzamy przed rozpoczęciem pracy.</span></p>
+        <a class="cta" href="#tilbod" style="margin-top:14px"><span class="is">Bóka</span><span class="en">Book</span><span class="sk">Objednať</span><span class="pl">Zamów</span> →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:var(--panel)">
+  <div class="wrap faq">
+    <div class="rv">
+      <div class="kick"><span class="is">Spurningar</span><span class="en">Questions</span><span class="sk">Otázky</span><span class="pl">Pytania</span></div>
+      <h2><span class="is">Gott að <em>vita</em></span><span class="en">Good to <em>know</em></span><span class="sk">Dobré <em>vedieť</em></span><span class="pl">Warto <em>wiedzieć</em></span></h2>
+    </div>
+    <div id="faq" class="rv"></div>
+  </div>
+</section>
+
+<section class="sec contact" id="tilbod">
+  <div class="ph" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="rv">
+      <div class="kick"><span class="is">Hafa samband</span><span class="en">Contact</span><span class="sk">Kontakt</span><span class="pl">Kontakt</span></div>
+      <h2><span class="is">Bókaðu <em>heimsókn</em></span><span class="en">Book a <em>visit</em></span><span class="sk">Objednajte <em>návštevu</em></span><span class="pl">Umów <em>wizytę</em></span></h2>
+      <p><span class="is">Segðu okkur hvað á að hreinsa og við svörum með verði, yfirleitt samdægurs.</span><span class="en">Tell us what needs cleaning and we reply with a price, usually the same day.</span><span class="sk">Napíšte, čo treba vyčistiť, a pošleme vám cenu, väčšinou ešte v ten deň.</span><span class="pl">Napisz, co trzeba wyczyścić, a odpiszemy z ceną, zwykle tego samego dnia.</span></p>
+      <div class="info">
+        <div><span class="is">Sími</span><span class="en">Phone</span><span class="sk">Telefón</span><span class="pl">Telefon</span>555 1234</div>
+        <div><span class="is">Netfang</span><span class="en">Email</span><span class="sk">E-mail</span><span class="pl">E-mail</span>hallo@ferskt.is</div>
+        <div><span class="is">Opnunartími</span><span class="en">Hours</span><span class="sk">Pracovný čas</span><span class="pl">Godziny pracy</span><span class="is" style="color:inherit;font-size:inherit">Mán–lau 8–20</span><span class="en" style="color:inherit;font-size:inherit">Mon–Sat 8–20</span><span class="sk" style="color:inherit;font-size:inherit">Po–So 8–20</span><span class="pl" style="color:inherit;font-size:inherit">Pon–Sob 8–20</span></div>
+      </div>
+      <p class="small"><span class="is">Sími, netfang og tími eru sýnishorn.</span><span class="en">Phone, email and hours are placeholders.</span><span class="sk">Telefón, e-mail a hodiny sú ukážkové.</span><span class="pl">Telefon, e-mail i godziny są przykładowe.</span></p>
+    </div>
+    <form id="f" class="rv">
+      <label><span><span class="is">Nafn</span><span class="en">Name</span><span class="sk">Meno</span><span class="pl">Imię</span></span><input id="n" required autocomplete="name"></label>
+      <label><span><span class="is">Sími</span><span class="en">Phone</span><span class="sk">Telefón</span><span class="pl">Telefon</span></span><input id="p" type="tel" required autocomplete="tel"></label>
+      <label class="full"><span><span class="is">Þjónusta</span><span class="en">Service</span><span class="sk">Služba</span><span class="pl">Usługa</span></span><select id="s"></select></label>
+      <label class="full"><span><span class="is">Lýsing</span><span class="en">Details</span><span class="sk">Popis</span><span class="pl">Opis</span></span><textarea id="d" rows="3"></textarea></label>
+      <label class="full chk"><input type="checkbox" id="gdpr" required><span><span class="is">Ég samþykki að upplýsingarnar séu eingöngu notaðar til að svara beiðninni.</span><span class="en">I agree that this information is used only to answer my request.</span><span class="sk">Súhlasím, že údaje budú použité len na odpoveď na moju požiadavku.</span><span class="pl">Zgadzam się, aby dane zostały użyte wyłącznie do odpowiedzi na moje zapytanie.</span></span></label>
+      <div class="full"><button class="cta f" type="submit"><span class="is">Senda beiðni</span><span class="en">Send request</span><span class="sk">Odoslať požiadavku</span><span class="pl">Wyślij zapytanie</span> →</button></div>
+      <div class="full" id="ok"><span class="is">Drög: formið verður tengt við tölvupóst áður en síðan fer í loftið.</span><span class="en">Draft: the form will be connected to email before launch.</span><span class="sk">Návrh: formulár prepojíme s e-mailom pred spustením.</span><span class="pl">Wersja robocza: formularz zostanie połączony z e-mailem przed startem.</span></div>
+    </form>
+  </div>
+</section>
+
+<a class="cta f mbook" href="#tilbod"><span class="is">Bóka heimsókn</span><span class="en">Book a visit</span><span class="sk">Objednať návštevu</span><span class="pl">Umów wizytę</span> →</a>
+<footer>
+  <div class="wrap">
+    <div><span class="logo" style="font-size:28px">Ferskt</span><br><span class="is">Teppa-, húsgagna- og ósonhreinsun á Norðurlandi.</span><span class="en">Carpet, upholstery and ozone care in North Iceland.</span><span class="sk">Tepovanie kobercov, čalúnenia a ozónové ošetrenie na severe Islandu.</span><span class="pl">Pranie dywanów, tapicerki i ozonowanie na północy Islandii.</span></div>
+    <div><b><span class="is">Hafðu samband</span><span class="en">Contact</span><span class="sk">Kontakt</span><span class="pl">Kontakt</span></b>555 1234<br>hallo@ferskt.is</div>
+    <div><b><span class="is">Svæði</span><span class="en">Area</span><span class="sk">Oblasť</span><span class="pl">Obszar</span></b>Akureyri · Eyjafjörður · Húsavík</div>
+    <div><b><span class="is">Fyrirtækið</span><span class="en">Company</span><span class="sk">Firma</span><span class="pl">Firma</span></b>Ferskt ehf. · kt. ——— · VSK ———</div>
+    <div class="credit" id="credit"><span class="is">Vinnuheiti og sýnishornsupplýsingar.</span><span class="en">Working name and sample details.</span><span class="sk">Pracovný názov a ukážkové údaje.</span><span class="pl">Robocza nazwa i przykładowe dane.</span></div>
+  </div>
+</footer>
+
+<script>
+{
+const svc=[
+ ['carpet.jpg','Teppi og mottur','Carpets and rugs','Heit vatnsskolun og öflug sogun draga óhreinindi, ryk og bletti djúpt upp úr trefjunum. Litirnir lifna við og teppið verður mjúkt aftur.','Hot-water rinsing and powerful extraction pull dirt, dust and stains from deep in the fibres. Colours come back to life and the carpet feels soft again.',[['Teppi','Carpet','1.200 kr./m²','1,200 kr./m²'],['Motta','Rug','frá 6.000 kr.','from 6,000 kr.']]],
+ ['sofa.jpg','Sófar og stólar','Sofas and chairs','Mild en áhrifarík hreinsun á áklæði, valin eftir efni. Sófinn þornar á nokkrum klukkustundum og er tilbúinn til notkunar sama dag.','Gentle yet effective cleaning of upholstery, chosen for each fabric. The sofa dries within hours and is ready to use the same day.',[['Sófi','Sofa','4.500 kr./sæti','4,500 kr./seat'],['Hægindastóll','Armchair','5.000 kr.','5,000 kr.']]],
+ ['bed.jpg','Dýnur','Mattresses','Djúphreinsun gegn ryki, svita og blettum, fyrir betri svefn. Hentar líka fyrir gistiheimili og Airbnb.','Deep cleaning against dust, sweat and stains, for better sleep. Also suited to guesthouses and Airbnb.',[['Dýna','Mattress','9.000 kr.','9,000 kr.']]]
+];
+const price=[['Teppi','Carpet','m²','m²',1200,20,5],['Sófi','Sofa','sæti','seat',4500,3,1],['Hægindastóll','Armchair','stk.','item',5000,0,1],['Dýna','Mattress','stk.','item',9000,1,1],['Bíll, innrétting','Car interior','stk.','item',19900,0,1],['Ósonmeðferð','Ozone treatment','herbergi','room',12000,0,1]];
+const faq=[
+ ['Hvað tekur langan tíma að þorna?','How long does drying take?','Yfirleitt nokkrar klukkustundir, eftir efni, hita og loftun.','Usually a few hours, depending on material, temperature and ventilation.'],
+ ['Nást allir blettir úr?','Do all stains come out?','Flestir blettir lagast mikið, en sumir gamlir litablettir nást ekki alveg. Við segjum þér það fyrirfram.','Most stains improve a lot, but some old dye marks won\'t come out fully. We tell you in advance.'],
+ ['Er ósonmeðferð örugg?','Is ozone treatment safe?','Já, þegar rétt er að farið. Enginn er inni á meðan og við loftum út á eftir.','Yes, when done correctly. Nobody is inside during treatment and we ventilate afterwards.'],
+ ['Þarf ég að vera heima?','Do I need to be home?','Ekki endilega. Við getum fengið lykil eftir samkomulagi.','Not necessarily. We can collect a key by arrangement.'],
+ ['Hvernig borga ég?','How do I pay?','Með korti eða millifærslu að verki loknu. Fyrirtæki fá reikning.','By card or transfer when the job is done. Businesses get an invoice.']
+];
+const TR={"1,200 kr./m²":["1 200 kr./m²","1 200 kr./m²"],"5,000 kr.":["5 000 kr.","5 000 kr."],"9,000 kr.":["9 000 kr.","9 000 kr."],"About us": ["O nás", "O nas"], "Area": ["Oblasť", "Obszar"], "Assessment": ["Posúdenie", "Ocena"], "Book": ["Objednať", "Zamów"], "Book a visit": ["Objednať návštevu", "Umów wizytę"], "Carpet, upholstery and ozone care": ["Tepovanie kobercov, čalúnenia a ozón", "Pranie dywanów, tapicerki i ozonowanie"], "Carpet, upholstery and ozone care in North Iceland.": ["Tepovanie kobercov, čalúnenia a ozónové ošetrenie na severe Islandu.", "Pranie dywanów, tapicerki i ozonowanie na północy Islandii."], "Company": ["Firma", "Firma"], "Contact": ["Kontakt", "Kontakt"], "Details": ["Popis", "Opis"], "Draft: the form will be connected to email before launch.": ["Návrh: formulár prepojíme s e-mailom pred spustením.", "Wersja robocza: formularz zostanie połączony z e-mailem przed startem."], "Email": ["E-mail", "E-mail"], "Estimate incl. VAT": ["Odhad vrátane DPH", "Szacunkowa cena z VAT"], "Fixed": ["Pevná", "Stała"], "Fixed price confirmed before we begin.": ["Pevnú cenu potvrdíme pred začatím práce.", "Stałą cenę potwierdzamy przed rozpoczęciem pracy."], "Home": ["Doma", "U Ciebie"], "Hours": ["Pracovný čas", "Godziny pracy"], "I agree that this information is used only to answer my request.": ["Súhlasím, že údaje budú použité len na odpoveď na moju požiadavku.", "Zgadzam się, aby dane zostały użyte wyłącznie do odpowiedzi na moje zapytanie."], "Mon–Sat 8–20": ["Po–So 8–20", "Pon–Sob 8–20"], "Name": ["Meno", "Imię"], "Ozone": ["Ozón", "Ozon"], "Ozone (O₃) breaks down the compounds that cause odours instead of masking them. Suited to smoke, pet smell, musty smell after damp, and rentals between guests.": ["Ozón (O₃) rozkladá látky, ktoré spôsobujú zápach, namiesto toho, aby ho len prekryl. Vhodný na cigaretový dym, zápach zvierat, zatuchnutý zápach po vlhkosti a prenajímané byty medzi hosťami.", "Ozon (O₃) rozkłada związki powodujące zapach, zamiast go maskować. Sprawdza się przy dymie papierosowym, zapachu zwierząt, stęchliźnie po wilgoci i w mieszkaniach na wynajem między gośćmi."], "Ozone removes odours but does not replace cleaning or mould repair. We tell you honestly what works.": ["Ozón odstraňuje zápach, ale nenahrádza upratovanie ani odstránenie plesne. Úprimne vám povieme, čo pomôže.", "Ozon usuwa zapachy, ale nie zastępuje sprzątania ani usuwania pleśni. Szczerze powiemy, co zadziała."], "Ozone treatment": ["Ozónové ošetrenie", "Ozonowanie"], "People, pets and plants leave. Ozone is not safe to breathe.": ["Ľudia, zvieratá a rastliny odídu. Vdychovanie ozónu nie je bezpečné.", "Ludzie, zwierzęta i rośliny wychodzą. Ozonem nie wolno oddychać."], "Phone": ["Telefón", "Telefon"], "Phone, email and hours are placeholders.": ["Telefón, e-mail a hodiny sú ukážkové.", "Telefon, e-mail i godziny są przykładowe."], "Prices": ["Ceny", "Ceny"], "Professional equipment, careful products and honest advice. We always tell you upfront what can be achieved and what it costs, before we begin.": ["Profesionálne stroje, šetrné prípravky a úprimné rady. Vždy vám vopred povieme, čo sa dá dosiahnuť a koľko to stojí.", "Profesjonalny sprzęt, delikatne środki i uczciwe doradztwo. Zawsze z góry mówimy, co da się osiągnąć i ile to kosztuje."], "Questions": ["Otázky", "Pytania"], "Refined deep cleaning of carpets, sofas and mattresses, and ozone treatment against odours. We come to you in Akureyri and across North Iceland.": ["Precízne hĺbkové tepovanie kobercov, sedačiek a matracov a ozónové ošetrenie proti zápachu. Prídeme k vám v Akureyri a na celom severe Islandu.", "Staranne pranie dywanów, kanap i materaców oraz ozonowanie przeciw zapachom. Przyjeżdżamy do Ciebie w Akureyri i na całej północy Islandii."], "SCROLL": ["POSUŇTE", "PRZEWIŃ"], "Sample prices in this draft.": ["Ukážkové ceny v návrhu.", "Przykładowe ceny w wersji roboczej."], "Send request": ["Odoslať požiadavku", "Wyślij zapytanie"], "Service": ["Služba", "Usługa"], "Services": ["Služby", "Usługi"], "Space cleared": ["Vyprázdnenie priestoru", "Opróżnienie pomieszczenia"], "Tell us what needs cleaning and we reply with a price, usually the same day.": ["Napíšte, čo treba vyčistiť, a pošleme vám cenu, väčšinou ešte v ten deň.", "Napisz, co trzeba wyczyścić, a odpiszemy z ceną, zwykle tego samego dnia."], "The ozone machine works in the closed space for a set time.": ["Ozónový prístroj pracuje v uzavretom priestore počas stanoveného času.", "Ozonator pracuje w zamkniętym pomieszczeniu przez ustalony czas."], "Treatment": ["Ošetrenie", "Zabieg"], "Ventilation": ["Vetranie", "Wietrzenie"], "We assess the source of the smell and the space.": ["Posúdime zdroj zápachu a priestor.", "Oceniamy źródło zapachu i pomieszczenie."], "We ventilate and hand the space back once it is safe.": ["Vyvetráme a priestor odovzdáme, keď je bezpečný.", "Wietrzymy i oddajemy pomieszczenie, gdy jest bezpieczne."], "Working name and sample details.": ["Pracovný názov a ukážkové údaje.", "Robocza nazwa i przykładowe dane."], "price confirmed upfront": ["cena potvrdená vopred", "cena potwierdzona z góry"], "service in Icelandic and English": ["web v štyroch jazykoch", "strona w czterech językach"], "we come to you": ["prídeme k vám", "przyjeżdżamy do Ciebie"], "Carpets and rugs": ["Koberce a predložky", "Dywany i dywaniki"], "Hot-water rinsing and powerful extraction pull dirt, dust and stains from deep in the fibres. Colours come back to life and the carpet feels soft again.": ["Výplach horúcou vodou a silné odsávanie vytiahnu špinu, prach a škvrny z hĺbky vlákien. Farby ožijú a koberec je opäť mäkký.", "Płukanie gorącą wodą i mocne odsysanie wyciągają brud, kurz i plamy z głębi włókien. Kolory ożywają, a dywan znów jest miękki."], "Carpet": ["Koberec", "Dywan"], "Rug": ["Predložka", "Dywanik"], "from 6,000 kr.": ["od 6 000 kr.", "od 6 000 kr."], "Sofas and chairs": ["Sedačky a stoličky", "Kanapy i krzesła"], "Gentle yet effective cleaning of upholstery, chosen for each fabric. The sofa dries within hours and is ready to use the same day.": ["Šetrné, no účinné tepovanie čalúnenia podľa druhu látky. Sedačka vyschne za pár hodín a v ten istý deň sa dá používať.", "Delikatne, ale skuteczne pranie tapicerki dobrane do tkaniny. Kanapa schnie w kilka godzin i tego samego dnia jest gotowa do użytku."], "Sofa": ["Sedačka", "Kanapa"], "4,500 kr./seat": ["4 500 kr./sedadlo", "4 500 kr./miejsce"], "Armchair": ["Kreslo", "Fotel"], "Mattresses": ["Matrace", "Materace"], "Deep cleaning against dust, sweat and stains, for better sleep. Also suited to guesthouses and Airbnb.": ["Hĺbkové čistenie proti prachu, potu a škvrnám pre lepší spánok. Vhodné aj pre penzióny a Airbnb.", "Głębokie czyszczenie z kurzu, potu i plam dla lepszego snu. Także dla pensjonatów i Airbnb."], "Mattress": ["Matrac", "Materac"], "m²": ["m²", "m²"], "seat": ["sedadlo", "miejsce"], "item": ["ks", "szt."], "Car interior": ["Interiér auta", "Wnętrze auta"], "room": ["miestnosť", "pomieszczenie"], "How long does drying take?": ["Ako dlho to schne?", "Jak długo schnie?"], "Usually a few hours, depending on material, temperature and ventilation.": ["Zvyčajne niekoľko hodín, podľa materiálu, teploty a vetrania.", "Zwykle kilka godzin, zależnie od materiału, temperatury i wietrzenia."], "Do all stains come out?": ["Odstránia sa všetky škvrny?", "Czy zejdą wszystkie plamy?"], "Most stains improve a lot, but some old dye marks won't come out fully. We tell you in advance.": ["Väčšina škvŕn sa výrazne zlepší, ale niektoré staré farebné škvrny úplne nezmiznú. Povieme vám to vopred.", "Większość plam bardzo się poprawia, ale niektóre stare przebarwienia nie zejdą całkowicie. Powiemy o tym z góry."], "Is ozone treatment safe?": ["Je ozónové ošetrenie bezpečné?", "Czy ozonowanie jest bezpieczne?"], "Yes, when done correctly. Nobody is inside during treatment and we ventilate afterwards.": ["Áno, ak sa robí správne. Počas ošetrenia nikto nie je vnútri a potom vyvetráme.", "Tak, jeśli jest wykonane prawidłowo. Podczas zabiegu nikt nie przebywa w środku, a potem wietrzymy."], "Do I need to be home?": ["Musím byť doma?", "Czy muszę być w domu?"], "Not necessarily. We can collect a key by arrangement.": ["Nie nevyhnutne. Po dohode si môžeme vyzdvihnúť kľúč.", "Niekoniecznie. Po uzgodnieniu możemy odebrać klucz."], "How do I pay?": ["Ako zaplatím?", "Jak zapłacę?"], "By card or transfer when the job is done. Businesses get an invoice.": ["Kartou alebo prevodom po skončení práce. Firmy dostanú faktúru.", "Kartą lub przelewem po wykonaniu pracy. Firmy otrzymują fakturę."]};
+const L=(a,b)=>{const e=b??a,t=TR[e]||[e,e];return `<span class="is">${a}</span><span class="en">${e}</span><span class="sk">${t[0]}</span><span class="pl">${t[1]}</span>`};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const loc={is:'de-DE',en:'en-US',sk:'sk-SK',pl:'sk-SK'};let cur='is';
+const fmt=n=>n.toLocaleString(loc[cur]||'de-DE').replace(/\u00a0|\u202f/g,' ')+' kr.';
+const $=id=>document.getElementById(id);
+const rom=['I','II','III'];
+$('svc').innerHTML=svc.map(([img,a,b,c,d,li],i)=>`<div class="svc rv"><div class="img"><i style="background-image:url(${img})"></i></div><div><div class="n">${rom[i]}</div><h2>${L(a,b)}</h2><p>${L(c,d)}</p><ul>${li.map(([x,y,p,q])=>`<li>${L(x,y)}<span>${L(p,q)}</span></li>`).join('')}</ul></div></div>`).join('');
+$('faq').innerHTML=faq.map(([a,b,c,d])=>`<details><summary>${L(a,b)}</summary><p>${L(c,d)}</p></details>`).join('');
+const rows=()=>{$('rows').innerHTML=price.map(([a,b,u1,u2,p],i)=>`<div class="row"><div><b>${L(a,b)}</b><small>${fmt(p)} / ${L(u1,u2)}</small></div><div class="stp"><button type="button" data-i="${i}" data-d="-1" aria-label="minus">−</button><output id="q${i}">0</output><button type="button" data-i="${i}" data-d="1" aria-label="plus">+</button></div></div>`).join('');};rows();
+const qty=price.map(r=>r[5]);
+const draw=()=>{qty.forEach((q,i)=>$('q'+i).textContent=q);$('sum').textContent=fmt(qty.reduce((t,q,i)=>t+q*price[i][4],0))};
+$('rows').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;qty[i]=Math.max(0,qty[i]+(+b.dataset.d)*price[i][6]);draw()});
+draw();
+const sel=$('s'),root=document.documentElement,btn=$('lang');
+const fill=l=>{sel.innerHTML=price.map(x=>{const t=TR[x[1]]||[x[1],x[1]];return `<option>${esc(l==='is'?x[0]:l==='en'?x[1]:l==='sk'?t[0]:t[1])}</option>`}).join('')};
+const setL=l=>{cur=l;root.classList.remove('is','en','sk','pl');root.classList.add(l);root.lang=l;btn.value=l;fill(l);rows();draw();try{localStorage.setItem('ferskt-lang',l)}catch(e){}};
+let st='is';try{st=localStorage.getItem('ferskt-lang')||'is'}catch(e){}
+setL(['is','en','sk','pl'].includes(st)?st:'is');
+btn.addEventListener('change',()=>setL(btn.value));
+$('f').addEventListener('submit',e=>{e.preventDefault();$('ok').style.display='block'});
+const nav=$('nav');const onS=()=>nav.classList.toggle('solid',scrollY>60);addEventListener('scroll',onS,{passive:true});onS();
+if('IntersectionObserver' in window){root.classList.add('js');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el))}
+}
+</script>
+</body>
+</html>
